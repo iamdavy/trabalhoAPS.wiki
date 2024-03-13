@@ -11,8 +11,7 @@ Moradia Fácil é um aplicativo móvel com intuito de ajudar estudantes universi
 Acesso à moradia fácil e acessível.
 
 # Problema a ser resolvido # 
-O problema que queremos resolver  é a busca  por  moradias   que muitos ingressantes universitários   ou   universitários veteranos tem, incentivando a divisão  de custos com aluguel,  buscando incentivar os corretores de imóveis à utilizarem a plataforma para divulgar imóveis disponíveis para locação. Com nossa solução, universitários  que possuam moradia  e procuram algum colega de quarto, possam  divulgar seu interesse em dividir a moradia no aplicativo, assim facilitando a busca por uma moradia tornando-a acessível com forme o interesse dos Estudantes.
-
+O problema que queremos resolver é a busca por moradias que muitos ingressantes universitários ou universitários veteranos têm, incentivando a divisão de custos com aluguel e buscando incentivar os corretores de imóveis a utilizarem a plataforma para divulgar imóveis disponíveis para locação. Com nossa solução, universitários que possuam moradia e procuram algum colega de quarto possam divulgar seu interesse em dividir a moradia no aplicativo, assim facilitando a busca por uma moradia, tornando-a acessível conforme o interesse dos estudantes.
 # Público alvo # 
 Jovens universitários que buscam casas e apartamentos para alugar e corretores de imóveis que desejam divulgar seus serviços.
 

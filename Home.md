@@ -1,10 +1,11 @@
+# Moradia Fácil # 
 Moradia Fácil é um aplicativo móvel com intuito de ajudar estudantes universitários a encontrarem apartamentos e casas para alugar. 
 
 # Equipe # 
-Cauã Farias - 540832
-Francisco Davy - 537907
-Francisco Eduardo - 493530
-Vitória Maria - 537529
+* Cauã Farias - 540832
+* Francisco Davy - 537907
+* Francisco Eduardo - 493530
+* Vitória Maria - 537529
 
 # Área de Negócio # 
 Acesso à moradia digna e acessível.

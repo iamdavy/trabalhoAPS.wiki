@@ -14,3 +14,6 @@ O problema que queremos resolver é facilitar com que os estudantes universitár
 
 # Público alvo # 
 Jovens universitários que buscam casas e apartamentos para alugar e corretores de imóveis que desejam divulgar seus serviços.
+
+# Mini Teste 1 # 
+[Visão de Negócio](https://github.com/iamdavy/trabalhoAPS/wiki/Visão-de-Negócio)

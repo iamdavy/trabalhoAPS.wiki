@@ -13,7 +13,16 @@
 5. O usuário consegue alugar o apartamento.
 
 ## Encontrar um colega de quarto - CDU003
+1. O usuário faz uma publicação para informar que está buscando um colega de quarto.
+2. Outro usuário universitário que tiver interesse entra na publicação.
+3. O usuário clica no botão "Tenho interesse" e o sistema direciona para o chat onde eles podem se acertar.
+4. O usuário consegue um colega de quarto.
 
+## Configurar localização - CDU004
+1. Ao fazer o cadastro no sistema, o usuário indica qual a sua universidade.
+2. O sistema solicita um documento de comprovação de matrícula.
+3. O sistema verifica se o documento é válido.
+4. O sistema finaliza o cadastro e indica apartamentos próximos à faculdade do aluno.
 
 # Casos de uso completos
 ## Cadastrar um apartamento - CDU001

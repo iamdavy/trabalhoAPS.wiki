@@ -29,3 +29,19 @@
   2. O sistema direciona o usuário para o chat com o proprietário do imóvel.
   3. Os usuários não entram em um acordo e o universitário não consegue alugar o apartamento.
   4. O universitário procura um novo apartamento para alugar.
+
+## Encontrar um colega de quarto - CDU003
+* **Ator principal:** Usuário.
+* **Interessados e interesses:** Usuário que deseja encontrar um colega de quarto.
+* **Pré-condições:** Estar cadastrado como universitário no aplicativo.
+* **Garantia de sucesso:** O usuário universitário consegue um colega de quarto.
+* **Fluxo básico:**
+  1. O usuário universitário publica que está buscando um colega de quarto.
+  2. Outro usuário universitário vê a postagem e clica no botão "Tenho interesse".
+  3. O sistema direciona para o chat, onde os dois universitários entram em acordo.
+  4. A publicação se torna indisponível, pois o universitário encontrou um colega de quarto. 
+* **Fluxo alternativo:**
+  1. O usuário universitário publica que está buscando um colega de quarto.
+  2. Outro usuário universitário vê a postagem e clica no botão "Tenho interesse".
+  3. O sistema direciona para o chat, onde os dois universitários entram em acordo.
+  4. Os usuários não entram em acordo, a publicação continua disponível.

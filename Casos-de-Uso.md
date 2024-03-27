@@ -1,3 +1,20 @@
+# Casos de uso resumidos
+## Cadastrar um apartamento - CDU001
+1. O usuário proprietário de imóveis deve clicar no botão "Cadastrar apartamento".
+2. O sistema solicita informações necessárias para o cadastro.
+3. O sistema verifica se as informações fornecidas são válidas.
+4. O apartamento é cadastrado no sistema.
+
+## Alugar um apartamento - CDU002
+1. O usuário universitário entra na sessão de procura de apartamentos.
+2. O usuário escolhe um apartamento e clica no anúncio.
+3. O usuário clica no botão "Tenho interesse".
+4. O sistema direciona para o chat, onde o universitário e o proprietário do imóvel podem entrar em acordo.
+5. O usuário consegue alugar o apartamento.
+
+## Encontrar um colega de quarto - CDU003
+
+
 # Casos de uso completos
 ## Cadastrar um apartamento - CDU001
 * **Ator principal:** Usuário.

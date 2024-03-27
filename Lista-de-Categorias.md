@@ -11,3 +11,5 @@
 | Tempo de Locação |  Disponibilidade para aluguel curto/longo prazo. |
 | Chat | Espaço para interação entre terceiros. |
 | Cadastro de usuário | Para adicionar moradia ou buscar. |
+
+### Modelo de Domínio 

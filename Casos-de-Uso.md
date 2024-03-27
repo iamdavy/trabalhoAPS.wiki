@@ -45,3 +45,19 @@
   2. Outro usuário universitário vê a postagem e clica no botão "Tenho interesse".
   3. O sistema direciona para o chat, onde os dois universitários entram em acordo.
   4. Os usuários não entram em acordo, a publicação continua disponível.
+
+## Configurar localização - CDU004
+* **Ator principal:** Usuário.
+* **Interessados e interesses:** Usuário que deseja encontrar um apartamento.
+* **Pré-condições:** Estar cadastrado como universitário no aplicativo.
+* **Garantia de sucesso:** O usuário universitário consegue configurar sua localização.
+* **Fluxo básico:**
+  1. O usuário universitário, ao fazer o cadastro no sistema, informa a sua universidade.
+  2. O usuário envia um documento de comprovação de matrícula.
+  3. O sistema valida os dados fornecidos.
+  4. O sistema indica apartamentos próximos à universidade do aluno.
+* **Fluxo alternativo:**
+  1. O usuário universitário, ao fazer o cadastro no sistema, informa a sua universidade.
+  2. O usuário envia um documento de comprovação de matrícula.
+  3. O sistema indica que o documento é inválido.
+  4. O sistema não finaliza a configuração de localização.

@@ -21,4 +21,4 @@ Jovens universitários que buscam casas e apartamentos para alugar e corretores 
 * [Lista de Riscos](https://github.com/iamdavy/trabalhoAPS/wiki/Lista-de-Riscos)
 # Mini Teste 2 #
 * [Casos de Uso](https://github.com/iamdavy/trabalhoAPS/wiki/Casos-de-Uso)
-* [Modelo de domínio]()
+* [Modelo de domínio](https://github.com/iamdavy/trabalhoAPS/wiki/Lista-de-Categorias)

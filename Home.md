@@ -19,3 +19,6 @@ Jovens universitários que buscam casas e apartamentos para alugar e corretores 
 * [Visão de Negócio](https://github.com/iamdavy/trabalhoAPS/wiki/Visão-de-Negócio)
 * [Glossário](https://github.com/iamdavy/trabalhoAPS/wiki/Glossário)
 * [Lista de Riscos](https://github.com/iamdavy/trabalhoAPS/wiki/Lista-de-Riscos)
+# Mini Teste 2 #
+* [Casos de Uso](https://github.com/iamdavy/trabalhoAPS/wiki/Casos-de-Uso)
+* [Modelo de domínio]()

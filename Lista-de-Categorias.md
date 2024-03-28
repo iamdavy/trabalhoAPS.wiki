@@ -13,3 +13,4 @@
 | Cadastro de usuário | Para adicionar moradia ou buscar. |
 
 ### Modelo de Domínio 
+![Modelo de Dominio](https://github.com/iamdavy/trabalhoAPS/assets/134015512/a9b10cd5-8a44-4c92-97b7-2cbb2fe02cb4)

@@ -11,45 +11,6 @@ O usuário acessa a publicação do imóvel ou o perfil que deseja avaliar, ele 
 ## Denunciar usuário - CDU012
 O usuário identifica uma situação que ache inadequada, acessa o perfil do usuário que deseja denunciar e clica no botão "Denunciar perfil". Ao clicar no botão, aparece uma tela com um campo de texto para que o usuário descreva a situação que ocorreu (por exemplo, mensagens ofensivas, anúncios fraudulentos, comportamento suspeito), o sistema registra a denuncia, que será enviada para os administradores do aplicativo para que as medidas necessárias sejam tomadas. O aplicativo informa ao usuário que denunciou que o denunciado recebeu a devida suspensão de acordo com a gravidade do problema.
 
-# Casos de uso informais
-### 
- * Título:
->  Cadastrar um apartamento
-*  Atores:
-> Corretor de imóveis / Proprietário 
-*  Cenário principal:
-> O corretor/proprietário acessa o sistema, por meio do site ou aplicativo usando um dispositivo móvel ou computador. Ele seleciona a opção de cadastrar um imóvel. Ele insere os detalhes do imóvel  como endereço, número de quartos, preço do aluguel etc. Ele submete as informações para concluir o cadastro.
-*  Resultado esperado:
-> o imóvel é cadastrado com sucesso e vai para avaliação depois para listagem.  
-### 
-*  Título:
-> Alugar um apartamento
-*  Atores:
-> Estudante Universitário.
-*  Cenário principal:
-> O universitário acessa o sistema, por meio do site ou aplicativo usando um dispositivo móvel ou computador. Ele pesquisa apartamentos disponíveis para aluguel.Ele seleciona um apartamento de seu interesse. Ele manifesta interesse  para o corretor de imóveis ou proprietário para iniciar o processo de locação. 
-*  Resultado esperado:
-> O estudante fecha o contrato de locação do apartamento desejado.
-### 
-*  Título:
->Encontrar um Colega de Quarto
-*  Atores: 
-> Universitário 
-*  Cenário principal:
-> O estudante acessa o sistema. Ele seleciona a opção de encontrar um colega de quarto. Ele define seus critérios de busca, como gênero, idade, etc. Ele visualiza os perfis de outros estudantes que correspondem aos seus critérios. Ele inicia uma conversa com um potencial colega de quarto.
-*  Resultado esperado:
-> O estudante encontra um colega de quarto adequado para compartilhar o apartamento.
-
-*  Título:
->  Configurar Localização.
-*  Atores:
-> Estudante Universitário.
-*  Cenário principal:
-> O estudante acessa o sistema. Ele acessa as configurações de localização. Ele insere sua localização preferida, como cidade ou bairro. Ele salva as configurações. O estudante acessa o sistema. Ele acessa as configurações de localização. Ele insere sua localização preferida, como cidade ou bairro. Ele salva as configurações. O estudante acessa o sistema. Ele acessa as configurações de localização. Ele insere sua localização preferida, como cidade ou bairro. Ele salva as configurações.
-
-*  Resultado esperado:
-> A localização preferida do estudante é configurada no sistema.
-
 # Casos de uso resumidos
 ## Fazer cadastro como universitário no aplicativo - CDU005
 1. O usuário escolhe a opção de se cadastrar como universitário.

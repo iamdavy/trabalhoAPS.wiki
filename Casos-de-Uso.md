@@ -1,4 +1,17 @@
 # Casos de uso informais
+## Agendamento de visitas - CDU009
+O usuário cadastrado como universitário pesquisa imóveis, ele seleciona um específico de seu interesse e pode agendar uma visita para conhecer o local. O aplicativo exibe as datas e horários disponíveis para visitas, o usuário escolhe uma data e horário conveniente. O aplicativo envia uma notificação para o proprietário do imóvel, para que ele confirme que o universitário pode fazer a visita. A visita só é confirmada quando o proprietário do imóvel realiza a confirmação.
+
+## Troca de mensagens - CDU010
+O usuário acessa o aplicativo e seleciona a opção de mensagens. Ele escolhe o destinatário, que pode ser um proprietário de imóveis ou um usuário. No campo de texto o usuário escreve a mensagem que deseja e clica no botão de enviar. O destinatário recebe uma notificação da mensagem e pode responder ou não.
+
+## Avaliar um imóvel - CDU011
+O usuário acessa a publicação do imóvel ou o perfil que deseja avaliar, ele seleciona a opção de deixar uma avaliação e consegue escrever sua crítica em um campo de texto, ele também pode adicionar uma nota de 0 a 5 estrelas. Ele envia a avaliação e ela pode ser visualizada pelo público geral.
+
+## Denunciar usuário - CDU012
+O usuário identifica uma situação que ache inadequada, acessa o perfil do usuário que deseja denunciar e clica no botão "Denunciar perfil". Ao clicar no botão, aparece uma tela com um campo de texto para que o usuário descreva a situação que ocorreu (por exemplo, mensagens ofensivas, anúncios fraudulentos, comportamento suspeito), o sistema registra a denuncia, que será enviada para os administradores do aplicativo para que as medidas necessárias sejam tomadas. O aplicativo informa ao usuário que denunciou que o denunciado recebeu a devida suspensão de acordo com a gravidade do problema.
+
+# Casos de uso informais
 ### 
  * Título:
 >  Cadastrar um apartamento
@@ -38,30 +51,31 @@
 > A localização preferida do estudante é configurada no sistema.
 
 # Casos de uso resumidos
-## Cadastrar um apartamento - CDU001
-1. O usuário proprietário de imóveis deve clicar no botão "Cadastrar apartamento".
-2. O sistema solicita informações necessárias para o cadastro.
-3. O sistema verifica se as informações fornecidas são válidas.
-4. O apartamento é cadastrado no sistema.
+## Fazer cadastro como universitário no aplicativo - CDU005
+1. O usuário escolhe a opção de se cadastrar como universitário.
+2. O usuário envia suas informações e informa a sua universidade.
+3. O sistema solicita um documento de comprovação de matrícula ao usuário.
+4. O documento vai para análise, para verificar se ele é válido.
+5. Caso seja válido, o usuário é cadastrado com sucesso.
 
-## Alugar um apartamento - CDU002
-1. O usuário universitário entra na sessão de procura de apartamentos.
-2. O usuário escolhe um apartamento e clica no anúncio.
-3. O usuário clica no botão "Tenho interesse".
-4. O sistema direciona para o chat, onde o universitário e o proprietário do imóvel podem entrar em acordo.
-5. O usuário consegue alugar o apartamento.
+## Fazer cadastro como proprietário de imóveis no aplicativo - CDU006
+1. O usuário escolhe a opção de se cadastrar como proprietário de imóveis.
+2. O usuário envia suas informações.
+3. O sistema verifica se as informações são válidas.
+4. Caso sejam válidas, o cadastro é realizado com sucesso.
 
-## Encontrar um colega de quarto - CDU003
-1. O usuário faz uma publicação para informar que está buscando um colega de quarto.
-2. Outro usuário universitário que tiver interesse entra na publicação.
-3. O usuário clica no botão "Tenho interesse" e o sistema direciona para o chat onde eles podem se acertar.
-4. O usuário consegue um colega de quarto.
+## Fazer login no aplicativo - CDU007
+1. O usuário clica no botão de fazer login.
+2. O sistema solicita o e-mail e senha cadastrados no aplicativo.
+3. O sistema verifica se as informações coincidem.
+4. Caso as informações coincidam, o usuário faz login com sucesso.
 
-## Configurar localização - CDU004
-1. Ao fazer o cadastro no sistema, o usuário indica qual a sua universidade.
-2. O sistema solicita um documento de comprovação de matrícula.
-3. O sistema verifica se o documento é válido.
-4. O sistema finaliza o cadastro e indica apartamentos próximos à faculdade do aluno.
+## Excluir conta - CDU008
+1. Nas configurações do perfil, o usuário clica em "deletar conta".
+2. O sistema solicita o e-mail e senha do usuário, para confirmar se é realmente o proprietário da conta.
+3. O sistema verifica se as informações são válidas.
+4. Caso elas sejam válidas, o sistema envia uma mensagem para que o usuário confirme se quer realmente deletar a sua conta.
+5. Se o usuário clicar na opção afirmativa, a conta é excluída do sistema.
 
 # Casos de uso completos
 ## Cadastrar um apartamento - CDU001

@@ -87,17 +87,19 @@ O usuário identifica uma situação que ache inadequada, acessa o perfil do usu
   4. Os usuários não entram em acordo, a publicação continua disponível.
 
 ## Configurar localização - CDU004
-* **Ator principal:** Usuário.
-* **Interessados e interesses:** Usuário que deseja encontrar um apartamento.
-* **Pré-condições:** Estar cadastrado como universitário no aplicativo.
-* **Garantia de sucesso:** O usuário universitário consegue configurar sua localização.
+* **Ator principal:** Usuário (Universitário ou Corretor/Dono de Imóveis).
+* **Interessados e interesses:** Usuário que deseja configurar a busca por imóveis.
+* **Pré-condições:** Estar logado no sistema. 
+* **Garantia de sucesso:** O usuário  consegue configurar sua localização.
 * **Fluxo básico:**
-  1. O usuário universitário, ao fazer o cadastro no sistema, informa a sua universidade.
-  2. O usuário envia um documento de comprovação de matrícula.
-  3. O sistema valida os dados fornecidos.
-  4. O sistema indica apartamentos próximos à universidade do aluno.
+  1. O Usuário acessa a funcionalidade de configuração de localização no sistema.
+  2. O Sistema exibe opções para configurar a localização de acordo com a preferência do usuário.
+  3. O Usuário insere as informações de localização conforme sua preferência.
+  4. O Usuário solicita a confirmação da configuração da localização.
+  5. O Sistema valida e salva as informações de localização fornecidas pelo usuário.
+  6. O Usuário é redirecionado para a página principal ou de busca de moradias.
 * **Fluxo alternativo:**
-  1. O usuário universitário, ao fazer o cadastro no sistema, informa a sua universidade.
-  2. O usuário envia um documento de comprovação de matrícula.
-  3. O sistema indica que o documento é inválido.
-  4. O sistema não finaliza a configuração de localização.
+  1. O Sistema exibe uma mensagem de erro.
+  2. O Sistema permite que o usuário corrija as informações de localização.
+  3. Se as novas informações forem válidas, o Sistema confirma a configuração da localização e salva as informações.
+  4. O Usuário é redirecionado para a página principal ou de busca de moradias

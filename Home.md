@@ -23,4 +23,4 @@ Jovens universitários que buscam casas e apartamentos para alugar e corretores 
 * [Lista de Categorias](https://github.com/iamdavy/trabalhoAPS/wiki/Lista-de-Categorias)
 * [Modelo de domínio](https://github.com/iamdavy/trabalhoAPS/wiki/Lista-de-Categorias)
 # Mini Teste 3 #
-* [Diagrama de comunicação](https://github.com/iamdavy/trabalhoAPS/wiki/Diagramas de comunicação)
+* [Diagrama de comunicação](https://github.com/iamdavy/trabalhoAPS/wiki/Diagramas-de-comunicaçao)

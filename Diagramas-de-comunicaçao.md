@@ -12,4 +12,4 @@
 
 #CDU004 - Configuração localização
 
-![CDU004  diagrama de comunicação](C:\Users\Fabiana\Downloads\CDU0004COMU.drawio-20240411T024457Z-001)
+![Opera Instantâneo_2024-04-10_235424_CDU0004COMU drawio pdf](https://github.com/iamdavy/trabalhoAPS/assets/134015512/0e434103-fd6a-4841-ba38-c1bef0e9de80)

@@ -25,4 +25,4 @@ Jovens universitários que buscam casas e apartamentos para alugar e corretores 
 # Mini Teste 3 #
 * [Diagrama de comunicação](https://github.com/iamdavy/trabalhoAPS/wiki/Diagramas-de-comunicaçao)
 # Mini Teste 4 #
-* [Diagrama de classes](https://github.com/iamdavy/trabalhoAPS/wiki/Diagramas-de-classes)
+* [Diagrama de classe](https://github.com/iamdavy/trabalhoAPS/wiki/Diagrama-de-Classes)

@@ -5,3 +5,8 @@
 # CDU002 - Alugar um apartamento
 
 ![image](https://github.com/user-attachments/assets/25f48bd0-51d2-45a2-a402-b122e7fa9a32)
+
+# CDU003 - Encontrar um colega de quarto
+
+![image](https://github.com/user-attachments/assets/64c9be13-205d-47df-aed6-7f2fa715550a)
+

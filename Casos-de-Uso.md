@@ -86,7 +86,7 @@ O usuário (universitário ou proprietário de imóveis) identifica uma situaç�
   3. O sistema direciona para o chat, onde os dois universitários entram em acordo.
   4. Os usuários não entram em acordo, a publicação continua disponível.
 
-## Configurar localização - CDU004
+## Configurar localização de busca - CDU004
 * **Ator principal:** Usuário.
 * **Interessados e interesses:** Usuário que deseja configurar a busca por imóveis.
 * **Pré-condições:** Estar logado no sistema. 

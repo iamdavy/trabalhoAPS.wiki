@@ -80,7 +80,7 @@ public class Main {
         apartamento.exibirDetalhes();
     }
 }
-
+```
 ## Alugar um Apartamento(CDU002)
 ### Diagrama
 

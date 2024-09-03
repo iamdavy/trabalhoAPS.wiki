@@ -17,14 +17,14 @@
 ### classes e interfaces
 * Classe base "Imovel"
 
-
-> public abstract class Imovel {
+'''
+ public abstract class Imovel {
     protected String id;
     protected String localizacao;
     protected double preco;
     protected int numeroDeQuartos;
 
-> public Imovel(String id, String localizacao, double preco, int numeroDeQuartos) {
+ public Imovel(String id, String localizacao, double preco, int numeroDeQuartos) {
         this.id = id;
         this.localizacao = localizacao;
         this.preco = preco;
@@ -33,5 +33,4 @@
 
     public abstract void exibirDetalhes();
 }
-<
-
+'''

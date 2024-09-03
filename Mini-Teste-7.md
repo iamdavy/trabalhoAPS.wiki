@@ -37,7 +37,46 @@
 
     public abstract void exibirDetalhes();
 } 
+```
+
+* Interface: "ImovelFactory"
 
 
+```java
+public interface ImovelFactory {
+    Imovel criarImovel(String id, String localizacao, double preco, int numeroDeQuartos);
+}
 
+```
+* Classe concreta: "Apartamento"
+```java 
+public class Apartamento extends Imovel {
+    public Apartamento(String id, String localizacao, double preco, int numeroDeQuartos) {
+        super(id, localizacao, preco, numeroDeQuartos);
+    }
 
+    @Override
+    public void exibirDetalhes() {
+        System.out.println("Apartamento ID: " + id + ", Localização: " + localizacao + ", Preço: " + preco + ", Quartos: " + numeroDeQuartos);
+    }
+}
+```
+* Classe Concreta: "ApartamentoFactory"
+```java
+public class ApartamentoFactory implements ImovelFactory {
+    @Override
+    public Imovel criarImovel(String id, String localizacao, double preco, int numeroDeQuartos) {
+        return new Apartamento(id, localizacao, preco, numeroDeQuartos);
+    }
+}
+```
+
+* usando no main
+```java
+public class Main {
+    public static void main(String[] args) {
+        ImovelFactory apartamentoFactory = new ApartamentoFactory();
+        Imovel apartamento = apartamentoFactory.criarImovel("101", "Rua A, Centro", 1200.00, 2);
+        apartamento.exibirDetalhes();
+    }
+}

@@ -81,6 +81,17 @@ public class Main {
     }
 }
 ```
+* Fabrica para Apartamento
+```java
+// Fábrica específica para Apartamento
+public class ApartamentoFactory implements ImovelFactory {
+    @Override
+    public Imovel criarImovel(String id, String localizacao, double preco, int numeroDeQuartos) {
+        return new Apartamento(id, localizacao, preco, numeroDeQuartos);
+    }
+}
+```
+
 ## Alugar um Apartamento(CDU002)
 ### Diagrama
 
@@ -221,6 +232,26 @@ public class Postagem {
     }
 }
 ```
+* Interface: 
+```java
+
+public interface PostagemFactory {
+    Postagem criarPostagem(String descricao, Universitario usuario);
+}
+```
+* Classe concreta: " PostagemFactoryImpl"
+
+```java
+
+public class PostagemFactoryImpl implements PostagemFactory {
+    @Override
+    public Postagem criarPostagem(String descricao, Universitario usuario) {
+        return new Postagem(descricao, usuario);
+    }
+}
+
+```
+
 * Uso no Main
 ```java
 public class Main {

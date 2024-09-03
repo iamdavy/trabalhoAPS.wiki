@@ -18,7 +18,7 @@
 * Classe base "Imovel"
 
 
-public abstract class Imovel {
+> public abstract class Imovel {
     protected String id;
     protected String localizacao;
     protected double preco;
@@ -33,5 +33,5 @@ public abstract class Imovel {
 
     public abstract void exibirDetalhes();
 }
-
+<
 

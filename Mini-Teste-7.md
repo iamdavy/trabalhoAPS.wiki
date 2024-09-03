@@ -184,3 +184,60 @@ public class Main {
     }
 }
 ```
+## Alugar um Apartamento(CDU003)
+### Diagrama
+
+![Diagrama CDU003 drawio](https://github.com/user-attachments/assets/4643554e-638b-4b88-8498-00f2d9276afe)
+
+
+### Classes e interfaces
+
+* Classe concreta: "Postagem"
+```java
+public class Postagem {
+    private String descricao;
+    private Universitario usuario;
+    private boolean disponibilidade;
+
+    public Postagem(String descricao, Universitario usuario) {
+        this.descricao = descricao;
+        this.usuario = usuario;
+        this.disponibilidade = true;
+    }
+
+    public void publicarPostagem() {
+        System.out.println("Postagem publicada: " + descricao);
+    }
+
+    public void responderPostagem(Universitario interessado) {
+        System.out.println("Iniciando chat entre " + usuario.nome + " e " + interessado.nome);
+        boolean acordo = true;  
+        if (acordo) {
+            this.disponibilidade = false;
+            System.out.println("Colega de quarto encontrado.");
+        } else {
+            System.out.println("Negociação falhou. Postagem ainda disponível.");
+        }
+    }
+}
+```
+* Uso no Main
+```java
+public class Main {
+    public static void main(String[] args) {
+        UsuarioFactory universitarioFactory = new UniversitarioFactory();
+        Universitario universitario = (Universitario) universitarioFactory.criarUsuario("2", "Maria", "maria@example.com", "senha456");
+
+        UsuarioFactory proprietarioFactory = new ProprietarioFactory();
+        Proprietario proprietario = (Proprietario) proprietarioFactory.criarUsuario("1", "João", "joao@example.com", "senha123");
+
+        ImovelFactory apartamentoFactory = new ApartamentoFactory();
+        Apartamento apartamento = (Apartamento) apartamentoFactory.criarImovel("101", "Rua A, Centro", 1200.00, 2);
+
+        universitario.alugarApartamento(apartamento, proprietario);
+    }
+}
+```
+
+
+

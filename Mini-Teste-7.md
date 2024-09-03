@@ -135,3 +135,52 @@ public class Universitario extends Usuario {
     }
 }
 ```
+* Classe Concreta: "Proprietario"
+```java 
+public class Proprietario extends Usuario {
+    public Proprietario(String id, String nome, String email, String senha) {
+        super(id, nome, email, senha);
+    }
+
+    @Override
+    public void realizarLogin() {
+        System.out.println("Login realizado pelo proprietário: " + nome);
+    }
+}
+```
+* Classe Concreta: "UniversitarioFactory"
+
+```java
+public class ProprietarioFactory implements UsuarioFactory {
+    @Override
+    public Usuario criarUsuario(String id, String nome, String email, String senha) {
+        return new Proprietario(id, nome, email, senha);
+    }
+}
+```
+* Classe Concreta: "ProprietarioFactory"
+```java
+public class ProprietarioFactory implements UsuarioFactory {
+    @Override
+    public Usuario criarUsuario(String id, String nome, String email, String senha) {
+        return new Proprietario(id, nome, email, senha);
+    }
+}
+```
+* Uso no main
+```java
+public class Main {
+    public static void main(String[] args) {
+        UsuarioFactory universitarioFactory = new UniversitarioFactory();
+        Universitario universitario = (Universitario) universitarioFactory.criarUsuario("2", "Maria", "maria@example.com", "senha456");
+
+        UsuarioFactory proprietarioFactory = new ProprietarioFactory();
+        Proprietario proprietario = (Proprietario) proprietarioFactory.criarUsuario("1", "João", "joao@example.com", "senha123");
+
+        ImovelFactory apartamentoFactory = new ApartamentoFactory();
+        Apartamento apartamento = (Apartamento) apartamentoFactory.criarImovel("101", "Rua A, Centro", 1200.00, 2);
+
+        universitario.alugarApartamento(apartamento, proprietario);
+    }
+}
+```

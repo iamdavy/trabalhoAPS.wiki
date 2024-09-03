@@ -32,5 +32,5 @@ public abstract class Imovel {
 
     public abstract void exibirDetalhes();
 }
-
+>
 

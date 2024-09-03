@@ -272,10 +272,7 @@ public class Main {
 ## Alugar um Apartamento(CDU004)
 ### Diagrama
 
-diagrama 
 ![Diagrama CDU004 drawio](https://github.com/user-attachments/assets/112ae7da-a93a-4574-a7f8-2831ef6a90e5)
-aqui
-
 
 ### classes e interfaces
 * Classe PrefenciaDeBusca:
@@ -337,3 +334,38 @@ public class Main {
     }
 }
 ```
+
+# Usando Desing pattern Fabrica Abstrata:
+
+## Cadastrar um Apartamento (CDU001)
+
+### Diagrama
+![Diagrama CDU001ABS drawio](https://github.com/user-attachments/assets/b0b68166-08fc-448f-8d68-ac91a4d9faa2)
+
+### classes e interfaces
+
+## Alugar um Apartamento (CDU002)
+
+### Diagrama
+![Diagrama CDU002ABS drawio](https://github.com/user-attachments/assets/457adad0-a825-434c-8803-c4d1b3f49688)
+
+
+### classes e interfaces
+
+
+## Encontrar um Colega de Quarto (CDU003)
+
+### Diagrama
+![Diagrama CDU003ABS drawio](https://github.com/user-attachments/assets/fe5ca013-875d-47dd-b323-906554ce5240)
+
+
+### classes e interfaces
+
+
+## Configurar a Localização de Busca (CDU004)
+
+### Diagrama
+![Diagrama CDU004ABS drawio](https://github.com/user-attachments/assets/3ac4281d-16ea-48ce-a243-e4e218ac40f5)
+
+
+### classes e interfaces

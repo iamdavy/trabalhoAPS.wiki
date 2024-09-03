@@ -403,7 +403,10 @@ public class ProprietarioAbstractFactory implements UsuarioAbstractFactory {
         return new Proprietario(id, nome, email, senha);
     }
 }
+
+```
 * uso no Main
+
 ```java
 public class Main {
     public static void main(String[] args) {

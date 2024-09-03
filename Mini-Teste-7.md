@@ -18,22 +18,24 @@
 * Classe base "Imovel"
 
 
-***
+*** 
+``
+public abstract class Imovel {
+    protected String id;
+    protected String localizacao;
+    protected double preco;
+    protected int numeroDeQuartos;
 
-` public abstract class Imovel {`
-    `protected String id;`
-    `protected String localizacao;`
-    `protected double preco;`
-    `protected int numeroDeQuartos;`
+    public Imovel(String id, String localizacao, double preco, int numeroDeQuartos) {
+        this.id = id;
+        this.localizacao = localizacao;
+        this.preco = preco;
+        this.numeroDeQuartos = numeroDeQuartos;
+    }
 
- `public Imovel(String id, String localizacao, double preco, int numeroDeQuartos) {`
-        `this.id = id;`
-        `this.localizacao = localizacao;`
-        `this.preco = preco;`
-        `this.numeroDeQuartos = numeroDeQuartos;`
-    `}`
+    public abstract void exibirDetalhes();
+}
+``
 
-    `public abstract void exibirDetalhes();`
-`}`
 
 ***

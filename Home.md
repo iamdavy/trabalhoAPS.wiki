@@ -30,3 +30,5 @@ Jovens universitários que buscam casas e apartamentos para alugar e corretores 
 [Diagrama de Atividade](https://github.com/iamdavy/trabalhoAPS/wiki/Mini-Teste-5)
 # Mini Teste 6 # 
 [Diagrama de Máquina de Estados](https://github.com/iamdavy/trabalhoAPS/wiki/Mini-Teste-6)
+# Mini Teste 7 # 
+[Factory method e Abstract](https://github.com/iamdavy/trabalhoAPS/wiki/Mini-Teste-7)

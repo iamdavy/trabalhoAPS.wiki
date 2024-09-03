@@ -24,7 +24,7 @@
     protected double preco;
     protected int numeroDeQuartos;
 
-    public Imovel(String id, String localizacao, double preco, int numeroDeQuartos) {
+> public Imovel(String id, String localizacao, double preco, int numeroDeQuartos) {
         this.id = id;
         this.localizacao = localizacao;
         this.preco = preco;

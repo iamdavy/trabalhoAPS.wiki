@@ -272,7 +272,10 @@ public class Main {
 ## Alugar um Apartamento(CDU004)
 ### Diagrama
 
-diagrama aqui
+diagrama 
+![Diagrama CDU004 drawio](https://github.com/user-attachments/assets/112ae7da-a93a-4574-a7f8-2831ef6a90e5)
+aqui
+
 
 ### classes e interfaces
 * Classe PrefenciaDeBusca:

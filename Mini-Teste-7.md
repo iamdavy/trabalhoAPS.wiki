@@ -80,3 +80,58 @@ public class Main {
         apartamento.exibirDetalhes();
     }
 }
+
+## Alugar um Apartamento(CDU002)
+### Diagrama
+
+![Diagrama CDU002 drawio](https://github.com/user-attachments/assets/e4c4aa35-5469-40b8-bcb0-6ec28f3d987c)
+
+
+### classes e interfaces
+* Classe base: "Usuario"
+
+```java 
+public abstract class Usuario {
+    protected String id;
+    protected String nome;
+    protected String email;
+    protected String senha;
+
+    public Usuario(String id, String nome, String email, String senha) {
+        this.id = id;
+        this.nome = nome;
+        this.email = email;
+        this.senha = senha;
+    }
+
+    public abstract void realizarLogin();
+}
+
+```
+
+* Interface: "UsuarioFactory"
+
+```java
+public interface UsuarioFactory {
+    Usuario criarUsuario(String id, String nome, String email, String senha);
+}
+```
+* Classe Concreta: "Universitario"
+
+```java
+public class Universitario extends Usuario {
+    public Universitario(String id, String nome, String email, String senha) {
+        super(id, nome, email, senha);
+    }
+
+    @Override
+    public void realizarLogin() {
+        System.out.println("Login realizado pelo universitário: " + nome);
+    }
+
+    public void alugarApartamento(Apartamento apartamento, Proprietario proprietario) {
+        System.out.println("Tentando alugar apartamento com o proprietário: " + proprietario.nome);
+        // Lógica de aluguel
+    }
+}
+```

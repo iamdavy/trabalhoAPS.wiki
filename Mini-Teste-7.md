@@ -343,6 +343,33 @@ public class Main {
 ![Diagrama CDU001ABS drawio](https://github.com/user-attachments/assets/b0b68166-08fc-448f-8d68-ac91a4d9faa2)
 
 ### classes e interfaces
+* Interface Abstract Factory: ImovelAbstractFactory
+```java
+public interface ImovelAbstractFactory {
+    Imovel criarImovel(String id, String localizacao, double preco, int numeroDeQuartos);
+}
+```
+* Classe Concreta: ApartamentoAbstractFactory
+```java
+
+public class ApartamentoAbstractFactory implements ImovelAbstractFactory {
+    @Override
+    public Imovel criarImovel(String id, String localizacao, double preco, int numeroDeQuartos) {
+        return new Apartamento(id, localizacao, preco, numeroDeQuartos);
+    }
+}
+
+```
+* Uso no Main
+```java
+public class Main {
+    public static void main(String[] args) {
+        ImovelAbstractFactory apartamentoFactory = new ApartamentoAbstractFactory();
+        Imovel apartamento = apartamentoFactory.criarImovel("101", "Rua A, Centro", 1200.00, 2);
+        apartamento.exibirDetalhes();
+    }
+}
+```
 
 ## Alugar um Apartamento (CDU002)
 
@@ -351,6 +378,50 @@ public class Main {
 
 
 ### classes e interfaces
+* Interface
+```java
+
+
+public interface UsuarioAbstractFactory {
+    Usuario criarUsuario(String id, String nome, String email, String senha);
+}
+```
+* Fábrica Abstrata
+```java
+
+public class UniversitarioAbstractFactory implements UsuarioAbstractFactory {
+    @Override
+    public Usuario criarUsuario(String id, String nome, String email, String senha) {
+        return new Universitario(id, nome, email, senha);
+    }
+}
+
+
+public class ProprietarioAbstractFactory implements UsuarioAbstractFactory {
+    @Override
+    public Usuario criarUsuario(String id, String nome, String email, String senha) {
+        return new Proprietario(id, nome, email, senha);
+    }
+}
+* uso no Main
+```java
+public class Main {
+    public static void main(String[] args) {
+        UsuarioAbstractFactory universitarioFactory = new UniversitarioAbstractFactory();
+        Universitario universitario = (Universitario) universitarioFactory.criarUsuario("2", "Maria", "maria@example.com", "senha456");
+
+        UsuarioAbstractFactory proprietarioFactory = new ProprietarioAbstractFactory();
+        Proprietario proprietario = (Proprietario) proprietarioFactory.criarUsuario("1", "João", "joao@example.com", "senha123");
+
+        ImovelAbstractFactory apartamentoFactory = new ApartamentoAbstractFactory();
+        Apartamento apartamento = (Apartamento) apartamentoFactory.criarImovel("101", "Rua A, Centro", 1200.00, 2);
+
+        universitario.alugarApartamento(apartamento, proprietario);
+    }
+}
+
+```
+
 
 
 ## Encontrar um Colega de Quarto (CDU003)
@@ -360,7 +431,41 @@ public class Main {
 
 
 ### classes e interfaces
+* Interface
+```java
 
+public interface PostagemAbstractFactory {
+    Postagem criarPostagem(String descricao, Universitario usuario);
+}
+
+```
+* Fábrica Abstrata
+```java
+
+public class PostagemAbstractFactoryImpl implements PostagemAbstractFactory {
+    @Override
+    public Postagem criarPostagem(String descricao, Universitario usuario) {
+        return new Postagem(descricao, usuario);
+    }
+}
+
+```
+* Uso no main
+```java
+public class Main {
+    public static void main(String[] args) {
+        UsuarioAbstractFactory universitarioFactory = new UniversitarioAbstractFactory();
+        Universitario universitario = (Universitario) universitarioFactory.criarUsuario("2", "Maria", "maria@example.com", "senha456");
+        Universitario interessado = (Universitario) universitarioFactory.criarUsuario("3", "Carlos", "carlos@example.com", "senha789");
+
+        PostagemAbstractFactory postagemFactory = new PostagemFactory();
+        Postagem postagem = postagemFactory.criarPostagem("Procuro colega de quarto na região central.", universitario);
+        postagem.publicarPostagem();
+        postagem.responderPostagem(interessado);
+    }
+}
+
+```
 
 ## Configurar a Localização de Busca (CDU004)
 
@@ -369,3 +474,35 @@ public class Main {
 
 
 ### classes e interfaces
+* Interface
+
+```java
+public interface PreferenciaDeBuscaAbstractFactory {
+    PreferenciaDeBusca criarPreferenciaDeBusca(Usuario usuario);
+}
+```
+* Fábrica Abstrata
+
+```java
+public class PreferenciaDeBuscaAbstractFactoryImpl implements PreferenciaDeBuscaAbstractFactory {
+    @Override
+    public PreferenciaDeBusca criarPreferenciaDeBusca(Usuario usuario) {
+        return new PreferenciaDeBusca(usuario);
+    }
+}
+```
+* Uso no Main
+```java
+public class Main {
+    public static void main(String[] args) {
+        UsuarioAbstractFactory universitarioFactory = new UniversitarioAbstractFactory();
+        Universitario universitario = (Universitario) universitarioFactory.criarUsuario("2", "Maria", "maria@example.com", "senha456");
+
+        PreferenciaAbstractFactory preferenciaFactory = new PreferenciaDeBuscaFactory();
+        PreferenciaDeBusca preferencias = preferenciaFactory.criarPreferencia(universitario);
+        preferencias.adicionarLocalizacao("Centro");
+        preferencias.salvarPreferencias();
+    }
+}
+
+```

@@ -17,7 +17,7 @@
 ### classes e interfaces
 * Classe base "Imovel"
 
-> codigo 
+
 public abstract class Imovel {
     protected String id;
     protected String localizacao;

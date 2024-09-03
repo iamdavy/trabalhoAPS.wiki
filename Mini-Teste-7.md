@@ -269,6 +269,68 @@ public class Main {
     }
 }
 ```
+## Alugar um Apartamento(CDU004)
+### Diagrama
 
+diagrama aqui
 
+### classes e interfaces
+* Classe PrefenciaDeBusca:
+```java
 
+public class PreferenciaDeBusca {
+    private Usuario usuario;
+    private List<String> localizacoes;
+
+    public PreferenciaDeBusca(Usuario usuario) {
+        this.usuario = usuario;
+        this.localizacoes = new ArrayList<>();
+    }
+
+    public void adicionarLocalizacao(String localizacao) {
+        if (!localizacao.isEmpty()) {
+            localizacoes.add(localizacao);
+            System.out.println("Localização adicionada: " + localizacao);
+        } else {
+            System.out.println("Localização inválida.");
+        }
+    }
+
+    public void salvarPreferencias() {
+        System.out.println("Preferências de busca salvas.");
+    }
+}
+```
+* Interface: 
+```java
+
+public interface PreferenciaDeBuscaFactory {
+    PreferenciaDeBusca criarPreferenciaDeBusca(Usuario usuario);
+}
+```
+* Classe Concreta : "PreferenciaDeBuscaFactoryImpl "
+
+```java
+
+public class PreferenciaDeBuscaFactoryImpl implements PreferenciaDeBuscaFactory {
+    @Override
+    public PreferenciaDeBusca criarPreferenciaDeBusca(Usuario usuario) {
+        return new PreferenciaDeBusca(usuario);
+    }
+}
+
+```
+* Uso no main
+```java
+public class Main {
+    public static void main(String[] args) {
+        UsuarioAbstractFactory universitarioFactory = new UniversitarioAbstractFactory();
+        Universitario universitario = (Universitario) universitarioFactory.criarUsuario("2", "Maria", "maria@example.com", "senha456");
+
+        PreferenciaAbstractFactory preferenciaFactory = new PreferenciaDeBuscaFactory();
+        PreferenciaDeBusca preferencias = preferenciaFactory.criarPreferencia(universitario);
+        preferencias.adicionarLocalizacao("Centro");
+        preferencias.salvarPreferencias();
+    }
+}
+```

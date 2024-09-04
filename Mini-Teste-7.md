@@ -162,7 +162,7 @@ public class Proprietario extends Usuario {
 * Classe Concreta: "UniversitarioFactory"
 
 ```java
-public class ProprietarioFactory implements UsuarioFactory {
+public class universitarioFactory implements UsuarioFactory {
     @Override
     public Usuario criarUsuario(String id, String nome, String email, String senha) {
         return new Proprietario(id, nome, email, senha);

@@ -17,6 +17,7 @@
 * Se não houver apartamentos cadastrados, o iterador retornará uma mensagem informando que não há itens a serem iterados.
 
 ## Diagrama
+![CDU001IT drawio](https://github.com/user-attachments/assets/1c291ae3-2768-4237-8879-b956064ab639)
 
 ***
 ```java
@@ -80,6 +81,7 @@ public class Main {
 * Se todos os apartamentos já estiverem alugados, o iterador retornará uma mensagem informando que não há apartamentos disponíveis.
 
 ## Diagrama
+![CDU0002IT drawio](https://github.com/user-attachments/assets/96bc199f-1b53-4e9a-a987-124e7c6a855e)
 
 ***
 ```java
@@ -148,6 +150,7 @@ public class Main {
 * Se não houver postagens disponíveis, o iterador retorna uma mensagem informando que não há postagens para iterar.
 
 ## Diagrama
+![CDU0003IT drawio](https://github.com/user-attachments/assets/94bfa70d-947e-427b-8651-40fb46d5ac81)
 
 ***
 ```java
@@ -212,6 +215,7 @@ public class Main {
 * Se não houver localizações configuradas, o iterador retorna uma mensagem de que não há localizações disponíveis.
 
 ## Diagrama
+![CDU0004IT drawio](https://github.com/user-attachments/assets/0ddcaf43-c1d0-46e2-95bf-45f4b87865f3)
 
 ***
 ```java

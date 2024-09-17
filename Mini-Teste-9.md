@@ -17,6 +17,7 @@
 * Se o apartamento já existir ou houver erro nos dados, o sistema retorna um erro.
 
 ### Diagrama
+![CDU0001SG drawio](https://github.com/user-attachments/assets/2319aa81-c9aa-40e8-b9ca-3562e82f3ec3)
 
 *** 
 
@@ -74,7 +75,10 @@ class Apartamento {
 ### Cenário Alternativo
 * Se o apartamento já estiver alugado, o sistema retorna uma mensagem de erro.
 
-### Diagrama
+### 
+![CDU0002SG drawio](https://github.com/user-attachments/assets/26f86ffd-580b-4589-9fc3-d22e4c2c86d5)
+Diagrama
+
 *** 
 
 ```java
@@ -116,7 +120,9 @@ class Universitario {
 ### Cenário Alternativo
 * Se nenhum colega de quarto for encontrado ou a negociação falhar, o sistema mantém a postagem ativa.
 
-### Diagrama
+### 
+![CDU0003SG drawio](https://github.com/user-attachments/assets/ad0c9b74-2604-499d-8d23-a05842cb504c)
+Diagrama
 
 *** 
 
@@ -178,7 +184,10 @@ class Postagem {
 ### Cenário Alternativo
 * Se a localização for inválida, o sistema retorna uma mensagem de erro.
 
-## Diagrama
+## D
+![CDU004SG drawio](https://github.com/user-attachments/assets/c70d6db6-692f-40b0-8ab5-790b767bba27)
+iagrama
+
 *** 
 ```java
 public class PreferenciasBuscaManager {

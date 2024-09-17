@@ -120,9 +120,9 @@ class Universitario {
 ### Cenário Alternativo
 * Se nenhum colega de quarto for encontrado ou a negociação falhar, o sistema mantém a postagem ativa.
 
-### 
+### Diagrama
 ![CDU0003SG drawio](https://github.com/user-attachments/assets/ad0c9b74-2604-499d-8d23-a05842cb504c)
-Diagrama
+
 
 *** 
 

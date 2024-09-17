@@ -65,7 +65,6 @@ class Apartamento {
         return localizacao;
     }
 }
-
 ```
 
 ##  Alugar um Apartamento (CDU002)
@@ -79,6 +78,7 @@ class Apartamento {
 *** 
 
 ```java
+
 public class AluguelManager {
     private static AluguelManager instancia;
 
@@ -107,15 +107,17 @@ class Universitario {
         return nome;
     }
 }
-
 ```
+
 ## Encontrar um Colega de Quarto (CDU003)
+
 ### Cenário Básico
 * O universitário publica uma postagem procurando um colega de quarto. O sistema usa o Singleton para centralizar a gestão de todas as postagens.
 # Cenário Alternativo
 * Se nenhum colega de quarto for encontrado ou a negociação falhar, o sistema mantém a postagem ativa.
 
 ### Diagrama
+
 *** 
 
 ```java
@@ -166,21 +168,12 @@ class Postagem {
     public void marcarComoIndisponivel() {
         this.disponivel = false;
     }
-}
+} ```
 
-```
 ## Configurar a Localização de Busca (CDU004)
 
-Para responder ao Mini Teste 9, que pede a criação de classes representando cenários básicos e alternativos dos casos de uso principais, utilizando padrão Singleton e um diagrama de classes, você pode seguir o exemplo que descrevi anteriormente e usar o draw.io para desenhar os diagramas UML.
 
-Aqui está o conteúdo preenchido com os códigos e os diagramas renderizados para responder o mini teste:
 
-Resposta do Mini Teste 9: Casos de Uso com Padrão Singleton
-1. Cadastrar um Apartamento (CDU001)
-Cenário Básico
-O proprietário cadastra um novo apartamento no sistema. O sistema usa o padrão Singleton para garantir que o ApartamentoManager tenha uma única instância gerenciando todos os apartamentos.
-Cenário Alternativo
-Se o apartamento já existir ou houver erro nos dados, o sistema retorna um erro.
 Código Java:
 
 java

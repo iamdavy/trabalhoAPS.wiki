@@ -113,7 +113,7 @@ class Universitario {
 
 ### Cenário Básico
 * O universitário publica uma postagem procurando um colega de quarto. O sistema usa o Singleton para centralizar a gestão de todas as postagens.
-# Cenário Alternativo
+### Cenário Alternativo
 * Se nenhum colega de quarto for encontrado ou a negociação falhar, o sistema mantém a postagem ativa.
 
 ### Diagrama
@@ -168,165 +168,19 @@ class Postagem {
     public void marcarComoIndisponivel() {
         this.disponivel = false;
     }
-} ```
+} 
+ ```
 
 ## Configurar a Localização de Busca (CDU004)
-
-
-
-
-```java 
-public class ApartamentoManager {
-    private static ApartamentoManager instancia;
-    private List<Apartamento> apartamentos;
-
-    private ApartamentoManager() {
-        apartamentos = new ArrayList<>();
-    }
-
-    public static synchronized ApartamentoManager getInstancia() {
-        if (instancia == null) {
-            instancia = new ApartamentoManager();
-        }
-        return instancia;
-    }
-
-    public void cadastrarApartamento(Apartamento apartamento) {
-        apartamentos.add(apartamento);
-        System.out.println("Apartamento cadastrado: " + apartamento.getLocalizacao());
-    }
-
-    public void listarApartamentos() {
-        for (Apartamento a : apartamentos) {
-            System.out.println("Apartamento em: " + a.getLocalizacao());
-        }
-    }
-}
-
-class Apartamento {
-    private String id;
-    private String localizacao;
-    private double preco;
-    private int numeroDeQuartos;
-
-    public Apartamento(String id, String localizacao, double preco, int numeroDeQuartos) {
-        this.id = id;
-        this.localizacao = localizacao;
-        this.preco = preco;
-        this.numeroDeQuartos = numeroDeQuartos;
-    }
-
-    public String getLocalizacao() {
-        return localizacao;
-    }
-}
-2. Alugar um Apartamento (CDU002)
-### Cenário Básico
-* O universitário aluga um apartamento com sucesso. O sistema usa o Singleton para garantir que o AluguelManager gerencie o aluguel de forma centralizada.
-## Cenário Alternativo
-* Se o apartamento já estiver alugado, o sistema retorna uma mensagem de erro.
-
-```java
-
-public class AluguelManager {
-    private static AluguelManager instancia;
-
-    private AluguelManager() {}
-
-    public static synchronized AluguelManager getInstancia() {
-        if (instancia == null) {
-            instancia = new AluguelManager();
-        }
-        return instancia;
-    }
-
-    public void alugarApartamento(Apartamento apartamento, Universitario universitario) {
-        System.out.println("Aluguel realizado para " + universitario.getNome() + " no apartamento em " + apartamento.getLocalizacao());
-    }
-}
-
-class Universitario {
-    private String nome;
-
-    public Universitario(String nome) {
-        this.nome = nome;
-    }
-
-    public String getNome() {
-        return nome;
-    }
-} ```
-
-3. Encontrar um Colega de Quarto (CDU003)
-## Cenário Básico
-* O universitário publica uma postagem procurando um colega de quarto. O sistema usa o Singleton para centralizar a gestão de todas as postagens.
-### Cenário Alternativo
-* Se nenhum colega de quarto for encontrado ou a negociação falhar, o sistema mantém a postagem ativa.
-
-
-```java
-
-public class PostagemManager {
-    private static PostagemManager instancia;
-    private List<Postagem> postagens;
-
-    private PostagemManager() {
-        postagens = new ArrayList<>();
-    }
-
-    public static synchronized PostagemManager getInstancia() {
-        if (instancia == null) {
-            instancia = new PostagemManager();
-        }
-        return instancia;
-    }
-
-    public void adicionarPostagem(Postagem postagem) {
-        postagens.add(postagem);
-        System.out.println("Postagem adicionada: " + postagem.getDescricao());
-    }
-
-    public void listarPostagens() {
-        for (Postagem p : postagens) {
-            System.out.println("Postagem: " + p.getDescricao() + ", Disponível: " + p.isDisponivel());
-        }
-    }
-}
-
-class Postagem {
-    private String descricao;
-    private boolean disponivel;
-
-    public Postagem(String descricao) {
-        this.descricao = descricao;
-        this.disponivel = true;
-    }
-
-    public String getDescricao() {
-        return descricao;
-    }
-
-    public boolean isDisponivel() {
-        return disponivel;
-    }
-
-    public void marcarComoIndisponivel() {
-        this.disponivel = false;
-    }
-}
-```
-4. Configurar Localização para Busca (CDU004)
 
 ### Cenário Básico
 * O usuário configura a localização preferida para busca de imóveis. O sistema usa o Singleton para garantir que uma única instância de PreferenciasBuscaManager gerencie todas as preferências.
 ### Cenário Alternativo
 * Se a localização for inválida, o sistema retorna uma mensagem de erro.
 
-### Diagrama
+## Diagrama
 *** 
-
 ```java
-
 public class PreferenciasBuscaManager {
     private static PreferenciasBuscaManager instancia;
     private List<String> localizacoes;
@@ -355,3 +209,4 @@ public class PreferenciasBuscaManager {
 }
 
 ```
+

@@ -174,10 +174,8 @@ class Postagem {
 
 
 
-Código Java:
 
-java
-Copiar código
+```java 
 public class ApartamentoManager {
     private static ApartamentoManager instancia;
     private List<Apartamento> apartamentos;
@@ -223,14 +221,13 @@ class Apartamento {
     }
 }
 2. Alugar um Apartamento (CDU002)
-Cenário Básico
-O universitário aluga um apartamento com sucesso. O sistema usa o Singleton para garantir que o AluguelManager gerencie o aluguel de forma centralizada.
-Cenário Alternativo
-Se o apartamento já estiver alugado, o sistema retorna uma mensagem de erro.
-Código Java:
+### Cenário Básico
+* O universitário aluga um apartamento com sucesso. O sistema usa o Singleton para garantir que o AluguelManager gerencie o aluguel de forma centralizada.
+## Cenário Alternativo
+* Se o apartamento já estiver alugado, o sistema retorna uma mensagem de erro.
 
-java
-Copiar código
+```java
+
 public class AluguelManager {
     private static AluguelManager instancia;
 
@@ -258,16 +255,17 @@ class Universitario {
     public String getNome() {
         return nome;
     }
-}
-3. Encontrar um Colega de Quarto (CDU003)
-Cenário Básico
-O universitário publica uma postagem procurando um colega de quarto. O sistema usa o Singleton para centralizar a gestão de todas as postagens.
-Cenário Alternativo
-Se nenhum colega de quarto for encontrado ou a negociação falhar, o sistema mantém a postagem ativa.
-Código Java:
+} ```
 
-java
-Copiar código
+3. Encontrar um Colega de Quarto (CDU003)
+## Cenário Básico
+* O universitário publica uma postagem procurando um colega de quarto. O sistema usa o Singleton para centralizar a gestão de todas as postagens.
+### Cenário Alternativo
+* Se nenhum colega de quarto for encontrado ou a negociação falhar, o sistema mantém a postagem ativa.
+
+
+```java
+
 public class PostagemManager {
     private static PostagemManager instancia;
     private List<Postagem> postagens;
@@ -316,6 +314,7 @@ class Postagem {
         this.disponivel = false;
     }
 }
+```
 4. Configurar Localização para Busca (CDU004)
 
 ### Cenário Básico

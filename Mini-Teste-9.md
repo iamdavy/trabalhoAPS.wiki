@@ -75,9 +75,9 @@ class Apartamento {
 ### Cenário Alternativo
 * Se o apartamento já estiver alugado, o sistema retorna uma mensagem de erro.
 
-### 
+### Diagrama
 ![CDU0002SG drawio](https://github.com/user-attachments/assets/26f86ffd-580b-4589-9fc3-d22e4c2c86d5)
-Diagrama
+
 
 *** 
 
@@ -184,9 +184,8 @@ class Postagem {
 ### Cenário Alternativo
 * Se a localização for inválida, o sistema retorna uma mensagem de erro.
 
-## D
+## Diagrama
 ![CDU004SG drawio](https://github.com/user-attachments/assets/c70d6db6-692f-40b0-8ab5-790b767bba27)
-iagrama
 
 *** 
 ```java
